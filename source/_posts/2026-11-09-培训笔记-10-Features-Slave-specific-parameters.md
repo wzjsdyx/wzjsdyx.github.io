@@ -27,6 +27,8 @@ tags:
 
 ## 1、AMIB Read issuing  capability的unlimited说明？
 
+> 具体的说明可以参考
+
 ### 1.TRM说明
 
 即将 Read Issuing Capability 配置为 `0`，取消 AMIB 自身对读事务发出数量的限制。
@@ -92,8 +94,6 @@ Unlimited 并不意味着 Slave 可以接收无限笔事务，而是 AMIB 不再
 | 实时性           | 访问延迟可能更难控制                                       | 有利于控制访问延迟                                           |
 | 硬件开销         | 可能省去本地 Issuing 限制逻辑                              | 需要数量限制及相关控制逻辑                                   |
 | 适用目标         | 高吞吐率                                                   | 流量控制、实时性、QoS                                        |
-
-#### 使用场景-TBD
 
 
 
